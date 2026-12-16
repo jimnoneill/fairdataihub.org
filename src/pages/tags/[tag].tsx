@@ -23,6 +23,7 @@ type BlogList = {
     category: string;
     heroImage: string;
     imageAuthor: string;
+    authors?: string[];
   };
 };
 
@@ -99,6 +100,7 @@ const Blog: React.FC<BlogProps> = ({ filteredBlogList }) => {
                 imageAuthor={frontMatter.imageAuthor}
                 tags={frontMatter.tags}
                 category={frontMatter.category}
+                authors={frontMatter.authors}
               />
             </ul>
           </motion.div>
@@ -150,7 +152,6 @@ export const getStaticProps: GetStaticProps = async ({ params }) => {
   });
 
   const desired = typeof params?.tag === `string` ? params.tag : ``;
-  console.log(`desired`, desired);
 
   const filteredBlogList = blogList.filter((post) => {
     const tags: string[] = Array.isArray(post.frontMatter?.tags)

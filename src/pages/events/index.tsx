@@ -30,25 +30,32 @@ interface EventsProps {
 export default function Events({ eventsList }: EventsProps) {
   const today = dayjs().startOf(`day`);
 
-  const parseStart = (s?: string) => {
+  const parseDate = (s?: string) => {
     if (!s) return null;
     const isDateOnly = /^\d{4}-\d{2}-\d{2}$/.test(s);
     const d = isDateOnly ? dayjs(s, `YYYY-MM-DD`).startOf(`day`) : dayjs(s);
     return d.isValid() ? d : null;
   };
 
-  // Upcoming: start >= today
-  const upcoming = eventsList
-    .map((e) => ({ e, d: parseStart(e.frontMatter.startDateTime) }))
-    .filter(({ d }) => d && d.valueOf() >= today.valueOf())
-    .sort((a, b) => a.d!.valueOf() - b.d!.valueOf())
+  // Fall back to the start date when an event has no valid end date
+  const dated = eventsList
+    .map((e) => {
+      const start = parseDate(e.frontMatter.startDateTime);
+      const end = parseDate(e.frontMatter.endDateTime) ?? start;
+      return { e, start, end };
+    })
+    .filter(({ start, end }) => start && end);
+
+  // Upcoming: ends today or later, so ongoing events stay listed
+  const upcoming = dated
+    .filter(({ end }) => !end!.startOf(`day`).isBefore(today))
+    .sort((a, b) => a.start!.valueOf() - b.start!.valueOf())
     .map(({ e }) => e);
 
-  // Past: start < today
-  const past = eventsList
-    .map((e) => ({ e, d: parseStart(e.frontMatter.startDateTime) }))
-    .filter(({ d }) => d && d.valueOf() < today.valueOf())
-    .sort((a, b) => b.d!.valueOf() - a.d!.valueOf())
+  // Past: ended before today
+  const past = dated
+    .filter(({ end }) => end!.startOf(`day`).isBefore(today))
+    .sort((a, b) => b.start!.valueOf() - a.start!.valueOf())
     .map(({ e }) => e);
 
   const pastByYear = past.reduce<Record<string, EventsList[]>>((acc, ev) => {
@@ -70,10 +77,10 @@ export default function Events({ eventsList }: EventsProps) {
       />
 
       <div aria-hidden className="pointer-events-none fixed inset-0 -z-10">
-        <div className="absolute top-0 left-1/2 h-[720px] w-[1000px] -translate-x-1/2 bg-[radial-gradient(ellipse_at_center,rgba(211,75,171,0.30),rgba(211,75,171,0.12)_40%,transparent_75%)] blur-3xl" />
+        <div className="absolute top-0 left-1/2 h-180 w-250 -translate-x-1/2 bg-[radial-gradient(ellipse_at_center,rgba(211,75,171,0.30),rgba(211,75,171,0.12)_40%,transparent_75%)] blur-3xl" />
       </div>
 
-      <section className="container mx-auto w-full max-w-screen-xl px-4 pt-8 pb-16 xl:min-w-[1280px]">
+      <section className="container mx-auto w-full max-w-7xl px-4 pt-8 pb-16 xl:min-w-7xl">
         <motion.header
           initial={{ opacity: 0, y: 8 }}
           animate={{ opacity: 1, y: 0 }}
@@ -86,10 +93,10 @@ export default function Events({ eventsList }: EventsProps) {
           <p className="font-asap my-2 max-w-2xl text-lg text-stone-700 dark:text-stone-300">
             Join our talks, workshops, and community sessions on FAIR practices.
           </p>
-          <div className="via-primary/60 h-px w-full bg-gradient-to-r from-transparent to-transparent" />
+          <div className="via-primary/60 h-px w-full bg-linear-to-r from-transparent to-transparent" />
         </motion.header>
 
-        <h2 className="mb-3 text-sm font-semibold tracking-wider text-stone-500 uppercase">
+        <h2 className="mb-3 text-sm font-semibold text-stone-500">
           Upcoming Events
         </h2>
 
@@ -113,7 +120,7 @@ export default function Events({ eventsList }: EventsProps) {
         )}
 
         {upcomingRest.length > 0 && (
-          <ul className="mx-auto w-full max-w-5xl space-y-3">
+          <ul className="pace-y-3 mx-auto w-full">
             {upcomingRest.map(({ slug, frontMatter }) => (
               <EventListItem
                 key={slug}
@@ -131,9 +138,9 @@ export default function Events({ eventsList }: EventsProps) {
           </ul>
         )}
 
-        <div className="my-8 h-px w-full bg-gradient-to-r from-transparent via-slate-200 to-transparent" />
+        <div className="my-8 h-px w-full bg-linear-to-r from-transparent via-slate-200 to-transparent" />
 
-        <h2 className="mb-3 text-sm font-semibold tracking-wider text-stone-500 uppercase">
+        <h2 className="mb-3 text-sm font-semibold text-stone-500">
           Past Events
         </h2>
 
@@ -142,7 +149,7 @@ export default function Events({ eventsList }: EventsProps) {
             No past events yet.
           </p>
         ) : (
-          <div className="mx-auto w-full max-w-5xl">
+          <div className="mx-auto w-full">
             {Object.entries(pastByYear)
               .sort(([a], [b]) => Number(b) - Number(a))
               .map(([year, items]) => (

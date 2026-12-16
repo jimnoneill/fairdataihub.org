@@ -1,8 +1,6 @@
 import Image from 'next/image';
 import Marquee from 'react-fast-marquee';
 
-import { LinkPreview } from '@/components/ui/link-preview';
-
 export default function Collaborators() {
   const logoImages = [
     {
@@ -76,7 +74,7 @@ export default function Collaborators() {
       href: `https://www.mbfbioscience.com`,
     },
     {
-      src: `https://os.nav.fund/acknowledge/logos/TNF_Stacked_Logos/stacked_color.svg`,
+      src: `/images/collaborators/tnf-logo.png`,
       alt: `The Navigation Fund logo`,
       width: 250,
       height: 200,
@@ -115,7 +113,6 @@ export default function Collaborators() {
         <Marquee
           speed={60}
           gradient={true}
-          gradientColor={[255, 255, 255]}
           gradientWidth="25p"
           pauseOnHover={true}
           className="marquee-override"
@@ -126,15 +123,15 @@ export default function Collaborators() {
               key={index}
               className="mx-2 flex h-full w-full items-center justify-center"
             >
-              <LinkPreview url={logo.href}>
+              <a href={logo.href} target="_blank" rel="noopener noreferrer">
                 <Image
-                  className="!px-4 transition-all duration-100 hover:grayscale-0 sm:grayscale"
+                  className="px-4! transition-all duration-100 hover:grayscale-0 sm:grayscale"
                   src={logo.src}
                   alt={logo.alt}
                   width={logo.width}
                   height={logo.height}
                 />
-              </LinkPreview>
+              </a>
             </div>
           ))}
         </Marquee>

@@ -1,6 +1,27 @@
 [
   {
-    "project": ["aireadi"],
+    "project": [
+      "aireadi",
+      "posters-science"
+    ],
+    "title": "The State of Scientific Poster Sharing and Reuse",
+    "url": "https://doi.org/10.1038/s41597-026-08389-4",
+    "citation": "Gasimova, A., Mensah-Kane, P., Blake, G. F., Soundarajan, S., O’Neill, J., & Patel, B. (2026). The State of Scientific Poster Sharing and Reuse. Scientific Data. https://doi.org/10.1038/s41597-026-08389-4",
+    "type": "Journal Articles",
+    "year": 2026
+  },
+  {
+    "project": [],
+    "title": "A Practical Primer on Software Citation in Research",
+    "url": "https://doi.org/10.48550/arXiv.2609.28622",
+    "citation": "Floor S. Broekgaarden, Phil R. Van-Lane, Sasha Levina, Ahmed Bello, Sandra Gesing, Daniel S. Katz, Bhavesh Patel, Pengyin Shan, Samantha Teplitzky, Simon Thill, Peter K. G. Williams, Andrea Zonca",
+    "type": "Preprints",
+    "year": 2026
+  },
+  {
+    "project": [
+      "aireadi"
+    ],
     "title": "Navigating open data sharing and privacy in the age of clinical AI research: from reidentification to pseudo-reidentification",
     "url": "https://doi.org/10.1016/j.eclinm.2025.103729",
     "citation": "Hallaj, S., Heinke, A., Kalaw, F. G. P., Gim, N., Blazes, M., Owen, J., Dysinger, E., Benton, E. S., Cordier, B. A., Evans, N. G., Li-Pook-Than, J., Snyder, M. P., Nebeker, C., Zangwill, L. M., Baxter, S. L., McWeeney, S., Lee, C. S., Lee, A. Y., Patel, B., & AI-READI Consortium. (2026). Navigating open data sharing and privacy in the age of clinical AI research: From reidentification to pseudo-reidentification. eClinicalMedicine, 91, 103729. https://doi.org/10.1016/j.eclinm.2025.103729",
@@ -8,7 +29,19 @@
     "year": 2026
   },
   {
-    "project": ["aireadi"],
+    "project": [
+      "aireadi"
+    ],
+    "title": "Dataset documentation for responsible AI: analysis of suitability and usage for health datasets",
+    "url": "https://doi.org/10.1038/s41746-026-02714-2",
+    "citation": "Heinke, A., Huang, L., Simpkins, K. U., Kalaw, F. G. P., Karsolia, A., Singh, K., Soundarajan, S., Panny, B., Nebeker, C., Baxter, S. L., Lee, C. S., Lee, A. Y., Patel, B., & AI-READI Consortium. (2026). Dataset documentation for responsible AI: Analysis of suitability and usage for health datasets. npj Digital Medicine. https://doi.org/10.1038/s41746-026-02714-2",
+    "type": "Journal Articles",
+    "year": 2026
+  },
+  {
+    "project": [
+      "aireadi"
+    ],
     "title": "AI-READI: rethinking AI data collection, preparation and sharing in diabetes research and beyond",
     "url": "https://doi.org/10.1038/s42255-024-01165-x",
     "citation": "AI-READI Consortium. (2024). AI-READI: rethinking AI data collection, preparation and sharing in diabetes research and beyond. Nature Metabolism. https://doi.org/10.1038/s42255-024-01165-x",
@@ -16,7 +49,9 @@
     "year": 2024
   },
   {
-    "project": ["sodaforsparc"],
+    "project": [
+      "sodaforsparc"
+    ],
     "title": "SODA: Software to Support the Curation and Sharing of FAIR Autonomic Nervous System Data",
     "url": "https://doi.org/10.21105/joss.06140",
     "citation": "Marroquin, C., Clark, J., Portillo, D., Soundarajan, S., Ngo, T., & Patel, B. (2024). SODA: Software to Support the Curation and Sharing of FAIR Autonomic Nervous System Data. Journal of Open Source Software, 9(100), 6140. https://doi.org/10.21105/joss.06140",
@@ -24,7 +59,10 @@
     "year": 2024
   },
   {
-    "project": ["fairshare", "fairbiors"],
+    "project": [
+      "fairshare",
+      "fairbiors"
+    ],
     "url": "https://doi.org/10.1038/s41597-023-02463-x",
     "title": "Making Biomedical Research Software FAIR: Actionable Step-by-step Guidelines with a User-support Tool",
     "subtitle": "",
@@ -33,7 +71,9 @@
     "year": 2023
   },
   {
-    "project": ["eyeact"],
+    "project": [
+      "eyeact"
+    ],
     "url": "https://doi.org/10.1016/j.exer.2025.110342",
     "title": "Publicly Available Imaging Datasets for Age-related Macular Degeneration: Evaluation according to the Findable, Accessible, Interoperable, Reusable (FAIR) Principles",
     "subtitle": "",
@@ -42,7 +82,9 @@
     "year": 2025
   },
   {
-    "project": ["sparclink"],
+    "project": [
+      "sparclink"
+    ],
     "url": "https://doi.org/10.12688/f1000research.75071.1",
     "title": "SPARClink: an interactive tool to visualize the impact of the SPARC program",
     "subtitle": "",
@@ -51,7 +93,9 @@
     "year": 2022
   },
   {
-    "project": ["aqua"],
+    "project": [
+      "aqua"
+    ],
     "url": "https://doi.org/10.12688/f1000research.73018.1",
     "title": "AQUA: an Advanced QUery Architecture for the SPARC Portal",
     "subtitle": "",
@@ -60,7 +104,20 @@
     "year": 2021
   },
   {
-    "project": ["aireadi"],
+    "project": [
+      "aireadi"
+    ],
+    "url": "https://doi.org/10.48550/arXiv.2604.21150",
+    "title": "The State of Scientific Poster Sharing and Reuse",
+    "subtitle": "",
+    "citation": "Gasimova, A., Mensah-Kane, P., Blake, G. F., Soundarajan, S., ONeill, J., & Patel, B. (2026). The State of Scientific Poster Sharing and Reuse. arXiv. https://doi.org/10.48550/arXiv.2604.21150",
+    "type": "Preprints",
+    "year": 2026
+  },
+  {
+    "project": [
+      "aireadi"
+    ],
     "url": "https://doi.org/10.48550/arXiv.2508.01141",
     "title": "Standards in the Preparation of Biomedical Research Metadata: A Bridge2AI Perspective",
     "subtitle": "",
@@ -69,7 +126,9 @@
     "year": 2025
   },
   {
-    "project": ["aireadi"],
+    "project": [
+      "aireadi"
+    ],
     "url": "https://doi.org/10.1101/2025.11.18.689064",
     "title": "Dataset Documentation for Responsible AI: Analysis of Suitability and Usage for Health Datasets",
     "subtitle": "",
@@ -78,7 +137,9 @@
     "year": 2025
   },
   {
-    "project": ["aireadi"],
+    "project": [
+      "aireadi"
+    ],
     "url": "https://doi.org/10.48550/arXiv.2508.01140",
     "title": "Open Data Sharing in Clinical Research and Participants Privacy: Challenges and Opportunities in the Era of Artificial Intelligence",
     "subtitle": "",
@@ -87,7 +148,9 @@
     "year": 2025
   },
   {
-    "project": ["aireadi"],
+    "project": [
+      "aireadi"
+    ],
     "url": "https://doi.org/10.1101/2024.10.23.619844",
     "title": "AI-readiness for Biomedical Data: Bridge2AI Recommendations",
     "subtitle": "",
@@ -96,7 +159,9 @@
     "year": 2024
   },
   {
-    "project": ["aireadi"],
+    "project": [
+      "aireadi"
+    ],
     "url": "https://doi.org/10.1101/2024.07.29.24310315",
     "title": "Perspective on Harnessing Large Language Models to Uncover Insights in Diabetes Wearable Data",
     "subtitle": "",
@@ -105,7 +170,9 @@
     "year": 2024
   },
   {
-    "project": ["fairshare"],
+    "project": [
+      "fairshare"
+    ],
     "url": "https://doi.org/10.1101/2022.04.18.488694",
     "title": "Making Biomedical Research Software FAIR: Actionable Step-by-step Guidelines with a User-support Tool",
     "subtitle": "",
@@ -114,7 +181,9 @@
     "year": 2022
   },
   {
-    "project": ["sodaforsparc"],
+    "project": [
+      "sodaforsparc"
+    ],
     "url": "https://doi.org/10.1101/2021.02.10.430563",
     "title": "SPARC Data Structure: Rationale and Design of a FAIR Standard for Biomedical Research Data",
     "subtitle": "",
@@ -123,7 +192,9 @@
     "year": 2021
   },
   {
-    "project": ["knowmore"],
+    "project": [
+      "knowmore"
+    ],
     "url": "https://doi.org/10.1101/2021.08.08.455581",
     "title": "KnowMore: An Automated Knowledge Discovery Tool for the FAIR SPARC Datasets",
     "subtitle": "",
@@ -132,7 +203,55 @@
     "year": 2021
   },
   {
-    "project": ["codefair"],
+    "project": [
+      "posters-science"
+    ],
+    "url": "https://github.com/fairdataihub/posters-science",
+    "title": "Posters.science",
+    "subtitle": "",
+    "citation": "Posters.science. (started 2025). https://github.com/fairdataihub/posters-science (Development status: Active)",
+    "type": "Software",
+    "year": 2025
+  },
+  {
+    "project": [
+      "poster2json",
+      "posters-science"
+    ],
+    "url": "https://github.com/fairdataihub/poster2json",
+    "title": "poster2JSON",
+    "subtitle": "",
+    "citation": "poster2JSON. (started 2025). https://github.com/fairdataihub/poster2json (Development status: Active)",
+    "type": "Software",
+    "year": 2025
+  },
+  {
+    "project": [
+      "poster-sentry",
+      "posters-science"
+    ],
+    "url": "https://github.com/fairdataihub/poster-sentry",
+    "title": "PosterSentry",
+    "subtitle": "",
+    "citation": "PosterSentry. (started 2025). https://github.com/fairdataihub/poster-sentry (Development status: Active)",
+    "type": "Software",
+    "year": 2025
+  },
+  {
+    "project": [
+      "dmp-chef"
+    ],
+    "url": "https://github.com/fairdataihub/dmp-chef",
+    "title": "DMP Chef",
+    "subtitle": "",
+    "citation": "DMP Chef. (started 2025). https://github.com/fairdataihub/dmp-chef (Development status: Active)",
+    "type": "Software",
+    "year": 2025
+  },
+  {
+    "project": [
+      "codefair"
+    ],
     "url": "https://github.com/fairdataihub/codefair-app",
     "title": "Codefair",
     "subtitle": "",
@@ -141,7 +260,9 @@
     "year": 2024
   },
   {
-    "project": ["aireadi"],
+    "project": [
+      "aireadi"
+    ],
     "url": "https://github.com/AI-READI/fairhub-app",
     "title": "FAIRhub Study Management Platform",
     "subtitle": "",
@@ -150,7 +271,9 @@
     "year": 2022
   },
   {
-    "project": ["aireadi"],
+    "project": [
+      "aireadi"
+    ],
     "url": "https://github.com/AI-READI/fairhub-portal",
     "title": "FAIRhub Data Portal",
     "subtitle": "",
@@ -159,7 +282,9 @@
     "year": 2022
   },
   {
-    "project": ["aireadi"],
+    "project": [
+      "aireadi"
+    ],
     "url": "https://github.com/AI-READI/pyfairdatatools",
     "title": "Pyfairdatatools",
     "subtitle": "",
@@ -168,7 +293,9 @@
     "year": 2022
   },
   {
-    "project": ["aireadi"],
+    "project": [
+      "aireadi"
+    ],
     "url": "https://fairhub.io/datasets/1",
     "title": "Flagship Dataset of Type 2 Diabetes from the AI-READI Project",
     "subtitle": "",
@@ -177,7 +304,9 @@
     "year": 2022
   },
   {
-    "project": ["fairshare"],
+    "project": [
+      "fairshare"
+    ],
     "url": "https://github.com/fairdataihub/FAIRshare",
     "title": "FAIRshare",
     "subtitle": "",
@@ -186,7 +315,9 @@
     "year": 2021
   },
   {
-    "project": ["sodaforsparc"],
+    "project": [
+      "sodaforsparc"
+    ],
     "url": "https://github.com/fairdataihub/SODA-for-SPARC",
     "title": "SODA (Software to Organize Data Automatically) for SPARC",
     "subtitle": "",
@@ -195,7 +326,9 @@
     "year": 2019
   },
   {
-    "project": ["sodaforsparc"],
+    "project": [
+      "sodaforsparc"
+    ],
     "url": "https://doi.org/10.1096/fasebj.2020.34.s1.02483",
     "title": "SPARC: SODA, an interactive software for curating SPARC datasets",
     "subtitle": "",
@@ -204,7 +337,65 @@
     "year": 2020
   },
   {
-    "project": ["codefair"],
+    "project": [
+      "codefair"
+    ],
+    "url": "https://doi.org/10.5281/zenodo.24230924",
+    "title": "FAIR Principles for Research Software: From Principles to Practical Guidelines",
+    "subtitle": "",
+    "citation": "Patel, B. (2026, September 15-17). FAIR Principles for Research Software: From Principles to Practical Guidelines. 2026 NASA SMD Mission Software Workshop (MSW2026), Pasadena, CA. Zenodo. https://doi.org/10.5281/zenodo.24230924",
+    "type": "Conference Presentations",
+    "year": 2026
+  },
+  {
+    "project": [
+      "posters-science"
+    ],
+    "url": "https://doi.org/10.5281/zenodo.21830004",
+    "title": "Posters.science: Building Open Infrastructure for FAIR and AI-ready Scientific Posters",
+    "subtitle": "",
+    "citation": "Patel, B., O'Neill, J., Portillo, D., & Soundarajan, S. (2026, July 16). Posters.science: Building Open Infrastructure for FAIR and AI-ready Scientific Posters. Bioinformatics Open Source Conference (BOSC), Washington, DC. Zenodo. https://doi.org/10.5281/zenodo.21830004",
+    "type": "Conference Presentations",
+    "year": 2026
+  },
+  {
+    "project": [
+      "poster-sentry",
+      "posters-science"
+    ],
+    "url": "https://doi.org/10.5281/zenodo.21842322",
+    "title": "PosterSentry: a Lightweight Multimodal Classifier for Scientific Poster Quality Assurance in Open Repositories",
+    "subtitle": "",
+    "citation": "O'Neill, J., Sarin, P., Buttrick, A., & Patel, B. (2026, July 16). PosterSentry: a Lightweight Multimodal Classifier for Scientific Poster Quality Assurance in Open Repositories. Bioinformatics Open Source Conference (BOSC), Washington, DC. Zenodo. https://doi.org/10.5281/zenodo.21842322",
+    "type": "Conference Presentations",
+    "year": 2026
+  },
+  {
+    "project": [
+      "dmp-chef"
+    ],
+    "url": "https://doi.org/10.5281/zenodo.21841727",
+    "title": "Evaluating the Performance of LLMs in Drafting Data Management Plans",
+    "subtitle": "",
+    "citation": "Zeinali, N., Xuebin, D., Hofstein Grady, R., Praetzellis, M., Riley, B., & Patel, B. (2026, July 16). Evaluating the Performance of LLMs in Drafting Data Management Plans. Bioinformatics Open Source Conference (BOSC), Washington, DC. Zenodo. https://doi.org/10.5281/zenodo.21841727",
+    "type": "Conference Presentations",
+    "year": 2026
+  },
+  {
+    "project": [
+      "aireadi"
+    ],
+    "url": "https://zenodo.org/records/21830106",
+    "title": "Clinical Dataset Structure: A Universal Standard for Structuring Clinical Research Datasets",
+    "subtitle": "",
+    "citation": "Gasimova, A., Soundarajan, S., Gim, N., Shaffer, J., Owen, J., Lee, A., & Patel, B. (2026, July 13). Clinical Dataset Structure: A Universal Standard for Structuring Clinical Research Datasets. Intelligent Systems for Molecular Biology (ISMB) NIH track, Washington, DC. Zenodo. https://doi.org/10.5281/zenodo.21830106",
+    "type": "Conference Presentations",
+    "year": 2026
+  },
+  {
+    "project": [
+      "codefair"
+    ],
     "url": "https://zenodo.org/records/13948381",
     "title": "Codefair: Your Personal Assistant for Developing FAIR Software (Presentation)",
     "subtitle": "",
@@ -226,22 +417,25 @@
     "url": "https://doi.org/10.5281/zenodo.17268673",
     "title": "Presenting the Actionable Guidelines for FAIR Research Software Task Force (Presentation)",
     "subtitle": "",
-    "citation": "Patel, B., Garijo, D., & Actionable FAIR4RS Task Force. (2025, October 5). Presenting the Actionable Guidelines for FAIR Research Software Task Force (Presentation). US Research Software Engineering Conference 2025 (USRSE'25), Philadelphia, PA. Zenodo. https://doi.org/10.5281/zenodo.17268673",
+    "citation": "Patel, B., Garijo, D., & Actionable FAIR4RS Task Force. (2025, October 5). Presenting the Actionable Guidelines for FAIR Research Software Task Force (Presentation). US Research Software Engineering Conference 2025 (USRSE), Philadelphia, PA. Zenodo. https://doi.org/10.5281/zenodo.17268673",
     "type": "Conference Presentations",
     "year": 2025
   },
-
   {
-    "project": ["codefair"],
+    "project": [
+      "codefair"
+    ],
     "url": "https://doi.org/10.5281/zenodo.17268745",
     "title": "Making Research Software Findable, Accessible, Interoperable, Reusable (FAIR) with Codefair",
     "subtitle": "",
-    "citation": "Patel, B., Portillo, D., & Soundarajan, S. (2025, October 5). Making Research Software Findable, Accessible, Interoperable, Reusable (FAIR) with Codefair. US Research Software Engineering Conference 2025 (USRSE'25), Philadelphia, PA. Zenodo. https://doi.org/10.5281/zenodo.17268745",
+    "citation": "Patel, B., Portillo, D., & Soundarajan, S. (2025, October 5). Making Research Software Findable, Accessible, Interoperable, Reusable (FAIR) with Codefair. US Research Software Engineering Conference 2025 (USRSE), Philadelphia, PA. Zenodo. https://doi.org/10.5281/zenodo.17268745",
     "type": "Conference Presentations",
     "year": 2025
   },
   {
-    "project": ["codefair"],
+    "project": [
+      "codefair"
+    ],
     "url": "https://doi.org/10.7490/f1000research.1119824.1",
     "title": "Codefair: Make biomedical research software FAIR without breaking a sweat",
     "subtitle": "Slides presented at Bioinformatics Open Source Conference (BOSC), 2024",
@@ -250,7 +444,9 @@
     "year": 2024
   },
   {
-    "project": ["fairbiors"],
+    "project": [
+      "fairbiors"
+    ],
     "url": "https://doi.org/10.7490/f1000research.1119609.1",
     "title": "FAIR-BioRS: Actionable guidelines for making biomedical research software FAIR",
     "subtitle": "Slides presented at Intelligent Systems for Molecular Biology (ISMB) 2023 and Bioinformatics Open Source Conference (BOSC) 2023",
@@ -259,7 +455,9 @@
     "year": 2023
   },
   {
-    "project": ["fairshare"],
+    "project": [
+      "fairshare"
+    ],
     "url": "https://doi.org/10.7490/f1000research.1119055.1",
     "title": "Making biomedical research software findable, accessible, interoperable, reusable (FAIR) with FAIRshare",
     "subtitle": "Slides presented at Intelligent Systems for Molecular Biology (ISMB) 2022 and Bioinformatics Open Source Conference (BOSC) 2022",
@@ -268,16 +466,63 @@
     "year": 2022
   },
   {
+    "project": [
+      "aireadi"
+    ],
+    "url": "https://zenodo.org/records/21462937",
+    "title": "Clinical Dataset Structure: A Universal Framework for Structuring Clinical Research Datasets",
+    "subtitle": "",
+    "citation": "Gasimova, A., Soundarajan, S., Gim, N., Shaffer, J., Owen, J., Lee, A., & Patel, B. (2026). Clinical Dataset Structure: A Universal Framework for Structuring Clinical Research Datasets (Poster) (1.0.0). Bioinformatics Open Source Conference 2026 (BOSC), Washington, DC. Zenodo. https://doi.org/10.5281/zenodo.21462937",
+    "type": "Posters",
+    "year": 2026
+  },
+  {
+    "project": [
+      "posters-science"
+    ],
+    "url": "https://zenodo.org/records/21829859",
+    "title": "Posters.science: Building Open Infrastructure for FAIR and AI-ready Scientific Posters",
+    "subtitle": "",
+    "citation": "Patel, B., O'Neill, J., Portillo, D., & Soundarajan, S. (2026). Posters.science: Building Open Infrastructure for FAIR and AI-ready Scientific Posters (Poster) (1.0.0). Bioinformatics Open Source Conference 2026 (BOSC), Washington, DC. Zenodo. https://doi.org/10.5281/zenodo.21829859",
+    "type": "Posters",
+    "year": 2026
+  },
+  {
+    "project": [
+      "poster-sentry",
+      "posters-science"
+    ],
+    "url": "https://zenodo.org/records/21381896",
+    "title": "PosterSentry: A Lightweight Multimodal Classifier for Scientific Poster Quality Assurance in Open Repositories",
+    "subtitle": "",
+    "citation": "O'Neill, J., Sarin, P., Buttrick, A., & Patel, B. (2026). PosterSentry: A Lightweight Multimodal Classifier for Scientific Poster Quality Assurance in Open Repositories (Poster) (1.0.0). Bioinformatics Open Source Conference 2026 (BOSC), Washington, DC. Zenodo. https://doi.org/10.5281/zenodo.21381896",
+    "type": "Posters",
+    "year": 2026
+  },
+  {
+    "project": [
+      "dmp-chef"
+    ],
+    "url": "https://zenodo.org/records/21830002",
+    "title": "Evaluating the Performance of LLMs in Drafting Data Management Plans",
+    "subtitle": "",
+    "citation": "Zeinali, N., Dong, X., Grady, R. H., Riley, B., Patel, B., & Praetzellis, M. (2026). Evaluating the Performance of LLMs in Drafting Data Management Plans (Poster) (1.0.0). Bioinformatics Open Source Conference 2026 (BOSC), Washington, DC. Zenodo. https://doi.org/10.5281/zenodo.21830002",
+    "type": "Posters",
+    "year": 2026
+  },
+  {
     "project": [],
     "url": "https://doi.org/10.5281/zenodo.17268692",
     "title": "Presenting the Actionable Guidelines for FAIR Research Software Task Force (Poster)",
     "subtitle": "",
-    "citation": "Patel, B., Garijo, D., & Actionable FAIR4RS Task Force. (2025). Presenting the Actionable Guidelines for FAIR Research Software Task Force (Poster) (1.0.0). US Research Software Engineering Conference 2025 (USRSE'25), Philadelphia, PA. Zenodo. https://doi.org/10.5281/zenodo.17268692",
+    "citation": "Patel, B., Garijo, D., & Actionable FAIR4RS Task Force. (2025). Presenting the Actionable Guidelines for FAIR Research Software Task Force (Poster) (1.0.0). US Research Software Engineering Conference 2025 (USRSE), Philadelphia, PA. Zenodo. https://doi.org/10.5281/zenodo.17268692",
     "type": "Posters",
     "year": 2025
   },
   {
-    "project": ["aireadi"],
+    "project": [
+      "aireadi"
+    ],
     "url": "https://doi.org/10.5281/zenodo.13984769",
     "title": "Clinical Dataset Structure: A Universal Standard for Structuring Clinical Research Data and Metadata (Poster)",
     "subtitle": "",
@@ -286,16 +531,20 @@
     "year": 2024
   },
   {
-    "project": ["codefair"],
+    "project": [
+      "codefair"
+    ],
     "url": "https://f1000research.com/posters/14-745",
     "title": "Codefair: easily make Biomedical Research Software Findable, Accessible, Interoperable, Reusable (FAIR) (Poster)",
     "subtitle": "",
-    "citation": " Portillo D, Soundarajan S and Patel B. Codefair: easily make Biomedical Research Software Findable, Accessible, Interoperable, Reusable (FAIR) [version 1; not peer reviewed]. F1000Research 2025, 14:745 (poster) (https://doi.org/10.7490/f1000research.1120251.1)",
+    "citation": " Portillo D, Soundarajan S and Patel B. Codefair: easily make Biomedical Research Software Findable, Accessible, Interoperable, Reusable (FAIR) (Poster) [version 1; not peer reviewed]. F1000Research 2025, 14:745  (https://doi.org/10.7490/f1000research.1120251.1)",
     "type": "Posters",
     "year": 2025
   },
   {
-    "project": ["codefair"],
+    "project": [
+      "codefair"
+    ],
     "url": "https://doi.org/10.5281/zenodo.13948350",
     "title": "Codefair - Your Personal Assistant for Developing FAIR Software (Poster)",
     "subtitle": "",
@@ -304,7 +553,9 @@
     "year": 2024
   },
   {
-    "project": ["codefair"],
+    "project": [
+      "codefair"
+    ],
     "url": "https://doi.org/10.7490/f1000research.1119823.1",
     "title": "Codefair - Make biomedical research software FAIR without breaking a sweat",
     "subtitle": "Slides presented at Intelligent Systems for Molecular Biology (ISMB) 2023 and Bioinformatics Open Source Conference (BOSC) 2023",
@@ -313,7 +564,9 @@
     "year": 2024
   },
   {
-    "project": ["fairbiors"],
+    "project": [
+      "fairbiors"
+    ],
     "url": "https://doi.org/10.7490/f1000research.1119608.1",
     "title": "FAIR-BioRS: Actionable guidelines for making biomedical research software FAIR",
     "subtitle": "Poster presented at Intelligent Systems for Molecular Biology (ISMB) 2023 and Bioinformatics Open Source Conference (BOSC) 2023",
@@ -322,7 +575,9 @@
     "year": 2023
   },
   {
-    "project": ["fairshare"],
+    "project": [
+      "fairshare"
+    ],
     "url": "https://doi.org/10.7490/f1000research.1119054.1",
     "title": "Making biomedical research software FAIR with FAIRshare",
     "subtitle": "Poster presented at Intelligent Systems for Molecular Biology (ISMB) 2022 and Bioinformatics Open Source Conference (BOSC) 2022",
@@ -331,7 +586,9 @@
     "year": 2022
   },
   {
-    "project": ["aireadi"],
+    "project": [
+      "aireadi"
+    ],
     "url": "https://doi.org/10.5281/zenodo.13984710",
     "title": "Introduction to AI-READI, Studying Salutogenesis in T2DM (dkNET Presentation)",
     "subtitle": "",
@@ -340,7 +597,9 @@
     "year": 2024
   },
   {
-    "project": ["aireadi"],
+    "project": [
+      "aireadi"
+    ],
     "url": "https://doi.org/10.5281/zenodo.13984755",
     "title": "Introduction to AI-READI, Studying Salutogenesis in T2DM (Bridge2AI Lecture Series)",
     "subtitle": "",
@@ -349,7 +608,9 @@
     "year": 2024
   },
   {
-    "project": ["aireadi"],
+    "project": [
+      "aireadi"
+    ],
     "url": "https://zenodo.org/records/13328255",
     "title": "AI-READI Code of Conduct",
     "subtitle": "",
@@ -358,7 +619,9 @@
     "year": 2024
   },
   {
-    "project": ["aireadi"],
+    "project": [
+      "aireadi"
+    ],
     "url": "https://doi.org/10.5281/zenodo.10642459",
     "title": "License terms for reusing the AI-READI dataset",
     "subtitle": "",
@@ -367,7 +630,9 @@
     "year": 2024
   },
   {
-    "project": ["aireadi"],
+    "project": [
+      "aireadi"
+    ],
     "url": "https://doi.org/10.5281/zenodo.7641684",
     "title": "AI-READI Steering Committee Charter",
     "subtitle": "",
@@ -376,7 +641,9 @@
     "year": 2023
   },
   {
-    "project": ["aireadi"],
+    "project": [
+      "aireadi"
+    ],
     "url": "https://doi.org/10.5281/zenodo.7363102",
     "title": "Software Development Best Practices of the AI-READI Project",
     "subtitle": "",
@@ -385,7 +652,9 @@
     "year": 2022
   },
   {
-    "project": ["sodaforsparc"],
+    "project": [
+      "sodaforsparc"
+    ],
     "url": "https://sparc.science/news-and-events/community-spotlight/success-stories/sharing-is-caring-making-sparc-data-fair-with-soda",
     "title": "Sharing is Caring - Making SPARC data FAIR with SODA",
     "subtitle": "",
@@ -394,7 +663,31 @@
     "year": 2021
   },
   {
-    "project": ["eyeact"],
+    "project": [
+      "sodaforsparc"
+    ],
+    "url": "https://doi.org/10.1186/s42234-026-00213-z",
+    "title": "Accelerating the development of bioelectronic medicine: outcomes and innovations from the NIH SPARC initiative",
+    "subtitle": "",
+    "citation": "Patel, B., Pikov, V., Damaser, M. S., Boline, J., Tappan, S. J., Nickerson, D. P., Ward, M. P., Gunalan, P. K., Neufeld, E., Ludwig, K. A., Grethe, J. S., Wagenaar, J. B., & Martone, M. E. (2026). Accelerating the development of bioelectronic medicine: outcomes and innovations from the NIH SPARC initiative. Bioelectronic Medicine, 12(1), 20. https://doi.org/10.1186/s42234-026-00213-z",
+    "type": "Journal Articles",
+    "year": 2026
+  },
+  {
+    "project": [
+      "posters-science"
+    ],
+    "url": "https://doi.org/10.1126/science.zeeol4k",
+    "title": "Conference posters could garner a wider audience, thanks to a new online platform",
+    "subtitle": "",
+    "citation": "Brainard, J. (2026, September 9). Conference posters could garner a wider audience, thanks to a new online platform. Science. https://doi.org/10.1126/science.zeeol4k",
+    "type": "Web Articles",
+    "year": 2026
+  },
+  {
+    "project": [
+      "eyeact"
+    ],
     "url": "https://github.com/EyeACT/envision-portal",
     "title": "Envision Portal",
     "subtitle": "",
@@ -403,21 +696,14 @@
     "year": 2024
   },
   {
-    "project": ["eyeact"],
+    "project": [
+      "eyeact"
+    ],
     "url": "https://zenodo.org/records/18177260",
     "title": "White Paper - Envision Portal",
     "subtitle": "Architecture, philosophy, and design decisions behind the Eye ACT Envision Portal",
     "citation": "Soundarajan, S., Portillo, D., ONeill, J., Zeinali, N., Wue, Y., Lee, C., & Patel, B. (2026). White Paper - Envision Portal (1.0.0). Zenodo. https://doi.org/10.5281/zenodo.18177260",
     "type": "Preprints",
     "year": 2026
-  },
-  {
-    "project": ["eyeact"],
-    "url": "https://github.com/EyeACT/eyeactstudy.org",
-    "title": "Eye ACT Home Page",
-    "subtitle": "",
-    "citation": "Eye ACT Home Page (started 2025). https://github.com/EyeACT/eyeactstudy.org (Development status: Active)",
-    "type": "Software",
-    "year": 2025
   }
 ]

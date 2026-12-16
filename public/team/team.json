@@ -40,7 +40,8 @@
     "linkedin": {
       "show": true,
       "link": "https://www.linkedin.com/in/bvhpatel"
-    }
+    },
+    "startDate": "08/2015"
   },
   {
     "id": "Sanjay-Soundarajan",
@@ -81,7 +82,8 @@
     "orcid": {
       "show": true,
       "link": "https://orcid.org/0000-0003-2829-8032"
-    }
+    },
+    "startDate": "11/2020"
   },
   {
     "id": "Christopher-Marroquin",
@@ -109,7 +111,8 @@
     "linkedin": {
       "show": true,
       "link": "https://www.linkedin.com/in/christopher-marroquin/"
-    }
+    },
+    "startDate": "10/2021"
   },
   {
     "id": "Jacob-Clark",
@@ -137,14 +140,15 @@
     "linkedin": {
       "show": true,
       "link": "https://www.linkedin.com/in/jacob-clarksd/"
-    }
+    },
+    "startDate": "11/2021"
   },
   {
     "id": "Dorian-Portillo",
     "name": "Dorian Portillo (they/them)",
     "title": "Software Developer",
     "bio": "Dorian is a Guatemalan and Salvadoran frontend web developer with a focus on design and performance. They are non-binary and interested in seeing technology further progress society. During their free time they like spending time with family, playing video games and drinking matcha.",
-    "image": "/images/people/dorian-full.jpg",
+    "image": "/images/people/dorian-full-updated.jpg",
     "borderTop": true,
     "borderBottom": false,
     "education": [
@@ -165,7 +169,16 @@
     "linkedin": {
       "show": true,
       "link": "https://www.linkedin.com/in/dorian-portillo-4733b61b5/"
-    }
+    },
+    "website": {
+      "show": true,
+      "link": "https://dorianportillo.dev"
+    },
+    "orcid": {
+      "show": true,
+      "link": "https://orcid.org/0000-0002-4306-4464"
+    },
+    "startDate": "12/2020"
   },
   {
     "id": "Aydan-Gasimova",
@@ -198,7 +211,8 @@
     "linkedin": {
       "show": true,
       "link": "https://www.linkedin.com/in/aydan-gasimova-a98b7521b/"
-    }
+    },
+    "startDate": "01/2023"
   },
   {
     "id": "Xuebin-Dong",
@@ -231,50 +245,8 @@
     "linkedin": {
       "show": true,
       "link": "https://www.linkedin.com/in/dxb2306"
-    }
-  },
-  {
-    "id": "Nahid-Zeinali",
-    "name": "Nahid Zeinali (she/her)",
-    "title": "AI Research Scientist",
-    "bio": "Nahid Zeinali is an AI Research Scientist from Isfahan, Iran. She specializes in AI, NLP, and deep learning in healthcare and focuses on developing AI-driven healthcare solutions. She enjoys yoga, hiking, tennis, road trips, and Persian poetry in her free time.",
-    "image": "/images/people/nahid-full.jpg",
-    "borderTop": true,
-    "borderBottom": false,
-    "education": [
-      {
-        "degree": "Ph.D. in Informatics",
-        "institution": "University of Iowa",
-        "year": "2025"
-      },
-      {
-        "degree": "M.Sc. in Informatics",
-        "institution": "University of Iowa",
-        "year": "2023"
-      },
-      {
-        "degree": "M.Sc. in Informatics",
-        "institution": "Tarbiat Modares University, Iran",
-        "year": "2016"
-      },
-      {
-        "degree": "B.S. in Software Engineering",
-        "institution": "University of Azad Najafabad Isfahan, Iran",
-        "year": "2010"
-      }
-    ],
-    "twitter": {
-      "show": false,
-      "link": "https://x.com/ZeinaliNahid"
     },
-    "github": {
-      "show": true,
-      "link": "https://github.com/Nahidzeinali-web"
-    },
-    "linkedin": {
-      "show": true,
-      "link": "https://www.linkedin.com/in/nahid-zeinali-15440910b/"
-    }
+    "startDate": "01/2025"
   },
   {
     "id": "James-ONeill",
@@ -316,6 +288,7 @@
     "linkedin": {
       "show": true,
       "link": "https://www.linkedin.com/in/jimnoneill/"
-    }
+    },
+    "startDate": "09/2025"
   }
 ]

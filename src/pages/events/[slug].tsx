@@ -128,21 +128,23 @@ const EventPost: React.FC<PostProps> = ({ slug, frontMatter, postContent }) => {
             </h3>
           </Link>
 
-          <div className="my-2 flex items-center space-x-2">
-            <span className="me-2 rounded bg-purple-100 px-2.5 py-0.5 text-sm font-medium text-purple-800">
-              {type}
-            </span>
-            <span className="me-2 rounded bg-pink-100 px-2.5 py-0.5 text-sm font-medium text-pink-800">
-              {location}
+          <div className="my-2 flex items-center justify-between">
+            <div className="flex items-center gap-2">
+              <span className="me-2 rounded bg-purple-100 px-2.5 py-0.5 text-sm font-medium text-purple-800">
+                {type}
+              </span>
+              <span className="me-2 rounded bg-pink-100 px-2.5 py-0.5 text-sm font-medium text-pink-800">
+                {location}
+              </span>
+            </div>
+
+            <span className="bg-primary me-2 rounded px-2.5 py-0.5 text-sm font-medium text-purple-800">
+              <EventDates
+                startDateTime={startDateTime}
+                endDateTime={endDateTime}
+              />
             </span>
           </div>
-
-          <span className="bg-primary inline-flex items-center rounded-lg border border-white px-2 py-0.5">
-            <EventDates
-              startDateTime={startDateTime}
-              endDateTime={endDateTime}
-            />
-          </span>
 
           <hr className="my-4 border-dashed border-slate-200" />
 

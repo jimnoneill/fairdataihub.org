@@ -27,7 +27,7 @@ const DmpChef: React.FC = () => {
         buttons={[
           {
             text: `Visit DMP Chef`,
-            href: `https://survey.dmpchef.org/`,
+            href: `https://github.com/fairdataihub/dmpchef`,
             target: `_blank`,
             ariaLabel: `DMP Chef website`,
             rel: `noopener`,
@@ -105,8 +105,8 @@ const DmpChef: React.FC = () => {
           },
           {
             name: `Nahid Zeinali`,
-            href: `/team/#Nahid-Zeinali`,
-            external: false,
+            href: `https://www.linkedin.com/in/nahid-zeinali-15440910b/`,
+            external: true,
             image: `/images/people/nahid-head.jpg`,
           },
         ]}
